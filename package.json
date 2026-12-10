@@ -1,0 +1,15 @@
+{
+  "name": "ai-agent-github-radar",
+  "version": "1.0.0",
+  "description": "每周一 08:30 自动追踪 GitHub 上 Antigravity/Gemini 与 Muse 生态的 Top 20 热门与高增长项目汇总网站",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "fetch": "node scripts/fetch-github.mjs",
+    "build": "node scripts/build-site.mjs",
+    "update": "node scripts/fetch-github.mjs && node scripts/build-site.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "groups": [
+    {
+      "id": "antigravity-gemini",
+      "name": "Antigravity / Gemini",
+      "badge": "⚡ Antigravity / Gemini",
+      "tagline": "Google Antigravity 与 Gemini AI 编程助手生态 · 看得懂的功能分类与小白上手指引",
+      "topLimit": 20,
+      "risingLimit": 20,
+      "queries": [
+        {
+          "label": "总星榜候选",
+          "q": "antigravity OR \"gemini-cli\" OR \"gemini agent\" in:name,description,topics",
+          "sort": "stars",
+          "order": "desc",
+          "perPage": 100
+        },
+        {
+          "label": "近期活跃候选",
+          "q": "antigravity OR \"gemini-cli\" OR \"gemini-agent\" in:name,description,topics pushed:>={DATE_30D}",
+          "sort": "stars",
+          "order": "desc",
+          "perPage": 100
+        },
+        {
+          "label": "新创飙升候选",
+          "q": "antigravity OR \"gemini-cli\" OR \"gemini agent\" in:name,description,topics created:>={DATE_120D}",
+          "sort": "stars",
+          "order": "desc",
+          "perPage": 50
+        }
+      ],
+      "excludePatterns": [
+        "system_prompts_leaks",
+        "gravity-sim",
+        "orbital-mechanics",
+        "python-easter-egg",
+        "xkcd"
+      ],
+      "requireAiContextForKeywords": ["antigravity"],
+      "aiSignalKeywords": [
+        "ai",
+        "agent",
+        "agents",
+        "llm",
+        "gemini",
+        "claude",
+        "codex",
+        "mcp",
+        "skill",
+        "skills",
+        "cli",
+        "code",
+        "coding",
+        "ide",
+        "prompt",
+        "model",
+        "cursor",
+        "copilot",
+        "agy",
+        "workflow",
+        "proxy",
+        "router",
+        "sdk",
+        "assistant",
+        "automation",
+        "opencode"
+      ],
+      "fallbackCategory": {
+        "id": "ag-general",
+        "name": "实用小工具与效率扩展",
+        "icon": "🧩",
+        "description": "团队协作看板、日常自动化或跨界增效的实用小工具"
+      },
+      "categories": [
+        {
+          "id": "ag-cli-runtime",
+          "name": "开箱即用的助手与终端",
+          "icon": "💬",
+          "description": "装上就能直接对话、写代码、看额度或远程指挥 AI 干活的主程序和桌面工具",
+          "keywords": [
+            "gemini-cli",
+            "cli",
+            "terminal",
+            "ide",
+            "vscode",
+            "desktop",
+            "runtime",
+            "harness",
+            "client",
+            "app",
+            "shell",
+            "agy",
+            "editor",
+            "copilot",
+            "cowork",
+            "notch",
+            "theme",
+            "pibot"
+          ]
+        },
+        {
+          "id": "ag-skills-workflow",
+          "name": "拿来即用的 AI 技能包（Skills）",
+          "icon": "🧰",
+          "description": "给 AI 装上“现成外挂”：做 UI 设计、画 Logo、做科研、做 3D 建模或按专业规范干活",
+          "keywords": [
+            "skill",
+            "skills",
+            "skill.md",
+            "workflow",
+            "workflows",
+            "playbook",
+            "automation",
+            "ui-ux",
+            "design",
+            "spec-driven",
+            "subagent",
+            "slash",
+            "blender",
+            "logo",
+            "scientific",
+            "cybersecurity"
+          ]
+        },
+        {
+          "id": "ag-proxy-orchestration",
+          "name": "省钱聚合与多模型中转",
+          "icon": "💰",
+          "description": "合并多个 AI 会员额度防浪费、白嫖免费额度、或转换成通用接口的工具",
+          "keywords": [
+            "proxy",
+            "router",
+            "gateway",
+            "orchestration",
+            "multi-agent",
+            "swarm",
+            "quota",
+            "auth",
+            "oauth",
+            "openai-compatible",
+            "fallback",
+            "load-balance",
+            "free-claude",
+            "free tokens",
+            "magpie",
+            "pool",
+            "plan",
+            "subscription",
+            "cliproxy",
+            "agy-lab",
+            "sleepytoken"
+          ]
+        },
+        {
+          "id": "ag-codegraph-memory",
+          "name": "让 AI 读懂整个大项目",
+          "icon": "🧠",
+          "description": "把复杂的代码和文档整理成知识地图，让 AI 少犯错、少瞎猜、更省额度",
+          "keywords": [
+            "graph",
+            "codegraph",
+            "knowledge",
+            "memory",
+            "rag",
+            "context",
+            "index",
+            "codebase",
+            "ast",
+            "embedding",
+            "vector",
+            "understand",
+            "context-mode"
+          ]
+        },
+        {
+          "id": "ag-mcp-tools",
+          "name": "连接浏览器与外部工具（MCP/插件）",
+          "icon": "🔌",
+          "description": "给 AI 装上“手和脚”：控制安卓手机、加快插件响应、做逆向分析或连接其他软件",
+          "keywords": [
+            "mcp",
+            "model-context-protocol",
+            "mcp-server",
+            "plugin",
+            "plugins",
+            "extension",
+            "browser",
+            "playwright",
+            "devtools",
+            "tool",
+            "tools",
+            "connector",
+            "bridge",
+            "android",
+            "artemis",
+            "powertools",
+            "agy-fast"
+          ]
+        },
+        {
+          "id": "ag-awesome-ecosystem",
+          "name": "新手导航、合集与教程",
+          "icon": "📚",
+          "description": "老司机整理好的精选资源清单和几千套技能大合集，适合新手按图索骥直接抄作业",
+          "keywords": [
+            "awesome",
+            "curated",
+            "list",
+            "guide",
+            "tutorial",
+            "resources",
+            "collection",
+            "cookbook",
+            "cheatsheet",
+            "docs",
+            "template",
+            "starter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muse",
+      "name": "Muse",
+      "badge": "✨ Muse",
+      "tagline": "Meta Muse · Muse4AI · Muse Code 个人助手生态 · 从零基础到高阶联动一目了然",
+      "topLimit": 20,
+      "risingLimit": 20,
+      "queries": [
+        {
+          "label": "总星榜候选",
+          "q": "muse-code OR \"muse code\" OR muse-skills OR \"muse agent\" OR \"muse spark\" OR muse4ai in:name,description,topics",
+          "sort": "stars",
+          "order": "desc",
+          "perPage": 100
+        },
+        {
+          "label": "近期活跃候选",
+          "q": "muse-code OR \"muse code\" OR muse-skills OR \"muse agent\" OR muse4ai OR \"muse.ai\" in:name,description,topics pushed:>={DATE_30D}",
+          "sort": "stars",
+          "order": "desc",
+          "perPage": 100
+        },
+        {
+          "label": "新创飙升候选",
+          "q": "muse-code OR \"muse code\" OR muse-skills OR \"muse agent\" OR \"muse spark\" OR muse4ai in:name,description,topics created:>={DATE_120D}",
+          "sort": "stars",
+          "order": "desc",
+          "perPage": 50
+        }
+      ],
+      "excludePatterns": [
+        "system_prompts_leaks",
+        "audiomuse-ai",
+        "musescore",
+        "musetalk",
+        "musedash",
+        "muse-eeg",
+        "brainflow",
+        "headband",
+        "sheet music",
+        "rhythm game",
+        "adobe muse",
+        "midi",
+        "talking head",
+        "lip sync"
+      ],
+      "requireAiContextForKeywords": ["muse"],
+      "aiSignalKeywords": [
+        "agent",
+        "agents",
+        "ai",
+        "llm",
+        "skill",
+        "skills",
+        "mcp",
+        "cli",
+        "code",
+        "coding",
+        "spark",
+        "muse4ai",
+        "muse-code",
+        "muse-skills",
+        "muse.ai",
+        "prompt",
+        "workflow",
+        "bot",
+        "proxy",
+        "harness",
+        "os",
+        "assistant",
+        "spec"
+      ],
+      "fallbackCategory": {
+        "id": "muse-general",
+        "name": "实用小工具与效率扩展",
+        "icon": "🧩",
+        "description": "面向 Muse 生态的专项辅助脚本与实用小工具"
+      },
+      "categories": [
+        {
+          "id": "muse-client-runtime",
+          "name": "Muse 桌面端与核心替代品",
+          "icon": "🖥️",
+          "description": "可以直接装在电脑上的开源桌面客户端、把 Muse 变成常驻 AI 员工，或免费自部署平替",
+          "keywords": [
+            "muse4ai",
+            "agentlas",
+            "os",
+            "desktop",
+            "client",
+            "runtime",
+            "muse-code",
+            "muse code",
+            "spark",
+            "terminal",
+            "cli",
+            "harness",
+            "app",
+            "electron",
+            "alternative",
+            "comma",
+            "usage"
+          ]
+        },
+        {
+          "id": "muse-skills-workflow",
+          "name": "Muse 实用技能包与自动化",
+          "icon": "⚡",
+          "description": "点开即用的现成技能：制作 AI 视频、声音克隆、学术写作、SaaS 运营、自主学习",
+          "keywords": [
+            "skill",
+            "skills",
+            "muse-skills",
+            "workflow",
+            "spec",
+            "automation",
+            "playbook",
+            "task",
+            "prompt",
+            "pipeline",
+            "video",
+            "ugc",
+            "voice",
+            "academic",
+            "growth",
+            "active-learning"
+          ]
+        },
+        {
+          "id": "muse-proxy-bridge",
+          "name": "省钱中转与多 AI 联动",
+          "icon": "🌉",
+          "description": "把 Muse 转成标准 OpenAI 接口给其他软件用，或让 Muse 跟 Antigravity/Claude 在同一房间协作",
+          "keywords": [
+            "proxy",
+            "bridge",
+            "router",
+            "gateway",
+            "cliproxy",
+            "muse2api",
+            "openai-compatible",
+            "rotation",
+            "free-model",
+            "antigravity",
+            "claude",
+            "codex",
+            "gemini",
+            "multi-agent",
+            "adapter",
+            "pstack",
+            "aigit"
+          ]
+        },
+        {
+          "id": "muse-plugins-integration",
+          "name": "手机遥控与平台接入",
+          "icon": "🔌",
+          "description": "用手机/QQ/Telegram 远程指挥电脑上的 AI 干活，或无浏览器抓取社交内容等连接器",
+          "keywords": [
+            "mcp",
+            "plugin",
+            "extension",
+            "github",
+            "slack",
+            "telegram",
+            "qq",
+            "onebot",
+            "discord",
+            "webhook",
+            "oauth",
+            "integration",
+            "sdk",
+            "iphone",
+            "remote control",
+            "codync",
+            "museconnect",
+            "muse-tan"
+          ]
+        },
+        {
+          "id": "muse-awesome-templates",
+          "name": "入门合集与配置快照",
+          "icon": "📖",
+          "description": "现成几百条技能归档、Muse 完整使用百科指南与环境快照，照着抄作业最快上手",
+          "keywords": [
+            "awesome",
+            "list",
+            "guide",
+            "snapshot",
+            "template",
+            "starter",
+            "tutorial",
+            "collection",
+            "curated",
+            "docs",
+            "example",
+            "archive",
+            "everything-muse"
+          ]
+        }
+      ]
+    }
+  ]
+}

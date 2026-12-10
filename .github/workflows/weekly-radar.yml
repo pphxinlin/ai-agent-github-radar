@@ -1,0 +1,64 @@
+name: AI Agent GitHub Radar (Every 3 Days)
+
+on:
+  schedule:
+    # UTC 每 3 天 00:30 = 北京时间 (UTC+8) 每 3 天早上 08:30
+    - cron: '30 0 */3 * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  fetch-build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Node.js 环境
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 抓取 GitHub 两大 Agent 生态 Top 20 并生成中文小白解说
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/fetch-github.mjs
+
+      - name: 构建离线自包含宝藏榜网站
+        run: node scripts/build-site.mjs
+
+      - name: 提交最新快照与中文解说缓存（用于计算下期真实涨星）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): 每3天自动更新 AI Agent GitHub 宝藏榜数据"
+            git push
+          else
+            echo "data/ 目录无变更，跳过提交"
+          fi
+
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: 上传静态站点构建产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: 部署至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

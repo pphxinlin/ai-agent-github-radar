@@ -1,0 +1,831 @@
+{
+  "yetone/magpie": {
+    "zhTitle": "把多个 AI 会员额度打包，不浪费一分钱",
+    "zhSummary": "如果你同时买了好几个 AI 会员（Claude、ChatGPT、Copilot、GLM、Kimi 等），它能把额度全部放到一个池子里统一使用。当前账号额度用完时自动切换到下一个，避免单一工具突然断档。",
+    "highlights": [
+      "统一管理多家主流编程 AI 付费额度",
+      "一个用光自动无缝切下一个，不断工",
+      "支持接入 Claude Code、Codex 等常见助手"
+    ],
+    "audience": "适合买了多份 AI 订阅、想最大化利用额度的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "zhTitle": "让 AI 秒变高级设计师，做出好看的网页和界面",
+    "zhSummary": "给 AI 编程助手装上的 UI/UX 设计技能包。以前让 AI 写网页经常土里土气，装上它后，AI 会先懂配色、排版和组件审美，再帮你生成专业级的跨平台界面。",
+    "highlights": [
+      "全榜收藏最高，内置成熟 UI/UX 设计规范",
+      "兼容 Antigravity、Claude Code、Codex 等多工具",
+      "适合不懂美工的新手直接生成高级感前端页面"
+    ],
+    "audience": "适合想用 AI 做网站或 App 但不懂设计的美工小白",
+    "difficulty": "easy",
+    "isStarterPick": true
+  },
+  "graphify-labs/graphify": {
+    "zhTitle": "把大项目代码和文档变成关系图，让 AI 不再瞎猜",
+    "zhSummary": "直接把整个代码仓库连同文档、数据库表结构、配置和 PDF 一起整理成结构化的知识图谱。AI 查代码时按图索骥，不依赖复杂向量库也能精准回答问题。",
+    "highlights": [
+      "支持代码、SQL、配置和 PDF 统一建图",
+      "本地直接分析语法结构，每条关联都有据可查",
+      "大幅减少 AI 翻错文件或答非所问的概率"
+    ],
+    "audience": "适合面对庞大老项目、想让 AI 快速理清脉络的开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "addyosmani/agent-skills": {
+    "zhTitle": "Google 工程师整理的 AI 写代码“实战SOP”",
+    "zhSummary": "由知名工程专家整理的工程级 AI 技能包，把需求拆解、架构、测试和代码规范写成 AI 能直接照做的标准动作，让 AI 写出来的代码更稳、更像资深工程师。",
+    "highlights": [
+      "覆盖规划、实现、自查等完整工程流程",
+      "开箱支持 Antigravity、Claude Code、Cursor 等",
+      "把“怎么提示 AI 写好代码”变成现成模板"
+    ],
+    "audience": "适合希望 AI 写代码更规范、少出 Bug 的新手和工程师",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "google-gemini/gemini-cli": {
+    "zhTitle": "Google 官方免费的终端 AI 编程助手",
+    "zhSummary": "Google 官方开源的命令行 AI 代理，直接在电脑终端里调用 Gemini 模型帮你读写代码、改文件、跑命令和排查报错，是体验 Gemini 生态最正统的入口。",
+    "highlights": [
+      "Google 官方出品，原生深度整合 Gemini 与 MCP",
+      "一条命令安装即可在电脑终端里对话干活",
+      "完全开源，是众多 Gemini 扩展与插件的官方底座"
+    ],
+    "audience": "适合所有想第一时间免费上手官方 Gemini AI 助手的新手",
+    "difficulty": "easy",
+    "isStarterPick": true
+  },
+  "egonex-ai/understand-anything": {
+    "zhTitle": "生成可交互的代码知识地图，边看图边问 AI",
+    "zhSummary": "把陌生的项目代码转化成一张可以点击、搜索和向 AI 提问的可视化知识图谱，帮助你和 AI 一起快速搞懂陌生项目的来龙去脉。",
+    "highlights": [
+      "将代码库转化为可视化的交互关系图",
+      "支持边看图、边搜索、边向 AI 追问细节",
+      "适配 Gemini CLI、Claude Code、Cursor 等工具"
+    ],
+    "audience": "适合刚接手新项目、想快速看懂代码结构的学习者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "composiohq/awesome-claude-skills": {
+    "zhTitle": "全网最火的 AI 技能包（Skills）导航大合集",
+    "zhSummary": "按场景整理好的海量 AI 技能包、工作流和工具清单。不管你想让 AI 写文案、做表格、做开发还是跑自动化，都可以直接来这份清单里按图索骥。",
+    "highlights": [
+      "8 万+ 收藏的超高人气 Skills 导航宝库",
+      "涵盖办公自动化、研发、创意等多类现成资源",
+      "适合新手直接抄作业、挑现成技能安装"
+    ],
+    "audience": "适合刚接触 Skills 概念、想一次性逛遍热门插件的新手",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "colbymchenry/codegraph": {
+    "zhTitle": "本地自动同步的代码索引器，让 AI 更省 Token",
+    "zhSummary": "在本地提前把代码库建好索引并随代码改动自动更新，让 Antigravity、Gemini、Cursor 等工具查找代码时少调接口、少花 Token，响应快且数据不出本地。",
+    "highlights": [
+      "100% 本地运行，代码改动后索引自动同步",
+      "显著减少 AI 搜索文件次数和 Token 消耗",
+      "同时兼容 Antigravity、Gemini、Claude 等多工具"
+    ],
+    "audience": "适合觉得 AI 查代码太慢、总超上下文限额的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "alishahryar1/free-claude-code": {
+    "zhTitle": "零门槛免费调用多家 AI 编程助手（13亿+免费额度）",
+    "zhSummary": "把各种免费开源模型和浏览器会话打包起来，让你不花钱就能在终端、手机或网页里体验 Antigravity、Claude Code、Codex 等多种编程助手模式，甚至支持语音。",
+    "highlights": [
+      "整合超多免费模型额度，大幅降低尝鲜成本",
+      "支持终端、IDE、手机和网页浏览器多端使用",
+      "支持语音交互与多种主流 AI 工具工作模式"
+    ],
+    "audience": "适合不想先花钱买会员、想低成本体验 AI 编程的新手",
+    "difficulty": "medium",
+    "isStarterPick": true
+  },
+  "router-for-me/cliproxyapi": {
+    "zhTitle": "把各种 AI 命令行工具转成通用 API 接口来白嫖/共用",
+    "zhSummary": "一个强大的本地网关，可以把 Antigravity、Gemini、Muse Code、Codex、Claude Code 等封装成标准 OpenAI/Gemini/Claude 格式的 API，方便其他第三方客户端统一接入。",
+    "highlights": [
+      "一套接口同时打通 Gemini、GPT、Claude、Muse 等",
+      "可把命令行订阅额度变成通用 API 给任意软件用",
+      "Go 语言编写，性能高且同时在双阵营榜上名列前茅"
+    ],
+    "audience": "适合会配本地服务、想把多平台额度转成通用 API 的玩家",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "k-dense-ai/scientific-agent-skills": {
+    "zhTitle": "把 AI 变成科研助手：177 套科研技能 + 100+ 数据库",
+    "zhSummary": "全球 25 万科研人员在用的科学技能库，内置生物、化学、医学、药物研发等 177 个经过验证的技能与上百个科学数据库接入能力，写实验分析流程不用从零摸索。",
+    "highlights": [
+      "覆盖生信、化学、医学和药物研发全流程",
+      "177 个现成科研技能，拿来就能配合 AI 使用",
+      "兼容 Antigravity、Cursor、Claude Code 等标准"
+    ],
+    "audience": "适合科研人员、硕博学生和生物医药从业者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "multica-ai/multica": {
+    "zhTitle": "让多个 AI 编程助手同台协作的团队任务看板",
+    "zhSummary": "相当于给你的 AI 员工们建了一个共享“办公室看板”。你可以把 Antigravity、Claude Code、Codex 等不同助手都接到同一个看板上分工接任务，支持私有部署。",
+    "highlights": [
+      "把多个不同品牌的 AI 代理统一到一个任务面板",
+      "可视化追踪每个 AI 正在处理的任务进度",
+      "支持团队自部署，把 AI 真正当成团队成员管"
+    ],
+    "audience": "适合需要同时指挥多个 AI 助手协同推进项目的小团队",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "sickn33/agentic-awesome-skills": {
+    "zhTitle": "3000+ 可直接复用的 AI 技能超市（带本地搜索安装器）",
+    "zhSummary": "收录超过 3000 个现成的 AI 技能包，还自带本地目录检索和执行前预览工具，让 Gemini CLI、Cursor 等助手需要什么技能就自己查、自己选。",
+    "highlights": [
+      "3000+ 技能数量极其庞大，几乎涵盖常见研发场景",
+      "内置 AAS Core 工具，支持本地快速搜技能和预览",
+      "一套技能库通吃 CLI、MCP 和插件形态"
+    ],
+    "audience": "适合不想一个个找 GitHub、想一站式淘技能的用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "deusdata/codebase-memory-mcp": {
+    "zhTitle": "用 C 语言写的超快代码记忆 MCP，连文档和架构一起记",
+    "zhSummary": "一个高性能本地代码理解插件（MCP），把代码、文档和基础设施信息串联成持久化的图谱，还能在改完代码后智能判断该跑哪些测试，省时又准。",
+    "highlights": [
+      "C 语言打造，超大代码库也能秒级索引查询",
+      "支持变更感知的精准测试挑选，避免盲跑全量测试",
+      "通过标准 MCP 工具接入主流 AI 编程助手"
+    ],
+    "audience": "适合中大型项目开发者及对性能敏感的进阶用户",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "wshobson/agents": {
+    "zhTitle": "一次编写、到处通用的跨平台 AI 插件与技能生成器",
+    "zhSummary": "只要用简单的 Markdown 写一次规则，它就能自动帮你转换成 Antigravity CLI、Gemini、Claude Code、Cursor 等十多种工具各自的插件格式，并带自动校验。",
+    "highlights": [
+      "一套配置自动适配 7+ 种主流 AI 编程工具",
+      "自带质量校验与评测，减少手写配置出错",
+      "内置大量现成子代理（Subagent）和命令行模板"
+    ],
+    "audience": "适合经常在多个 AI 工具之间切换、不想重复写配置的人",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "alchaincyf/nuwa-skill": {
+    "zhTitle": "“女娲技能”：把任意大佬的思维方式提炼成 AI 角色",
+    "zhSummary": "很有创意的中文技能包，教你让 AI 从公开演讲、文章或资料中提炼出某个专家的心智模型、决策习惯和表达风格，把任何大佬“复刻”成你的专属 AI 顾问。",
+    "highlights": [
+      "中文原生态设计，理念直观、脑洞大开",
+      "不只是模仿语气，而是提炼思维与决策框架",
+      "装上即用，适合做头脑风暴、决策模拟或写作参谋"
+    ],
+    "audience": "适合想打造特定领域“AI 顾问”或内容创作者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "voltagent/awesome-agent-skills": {
+    "zhTitle": "官方团队与社区严选的 1000+ Agent 技能精选列表",
+    "zhSummary": "汇集了各大官方研发团队与社区出品的 1000 多个高质量技能包，分类清晰，直接兼容 Gemini CLI、Claude Code、Cursor 等主流工具。",
+    "highlights": [
+      "收录大量官方背书的技能包，质量更有保障",
+      "按场景整理，方便新手对比挑选",
+      "兼容主流开放 Agent Skills 标准"
+    ],
+    "audience": "适合想找可靠官方来源技能包的入门用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "mukul975/anthropic-cybersecurity-skills": {
+    "zhTitle": "817 套网络安全实战技能（对齐 6 大国际安全标准）",
+    "zhSummary": "专为安全审计和漏洞排查打造的 AI 技能合集，覆盖 29 个安全细分领域并映射 ATT&CK、NIST 等 6 大安全框架，让 Gemini CLI 等助手化身安全专家。",
+    "highlights": [
+      "817 个结构化安全技能，覆盖攻防与合规审计",
+      "严格对齐国际权威网络安全标准框架",
+      "Apache 2.0 开源协议，兼容 20+ 种主流平台"
+    ],
+    "audience": "适合安全工程师、运维人员或做代码安全体检的开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "mksglu/context-mode": {
+    "zhTitle": "帮 AI 省下 99% 上下文空间的本地“记忆压缩器”",
+    "zhSummary": "运行命令或查资料时动辄吐出几万行日志，很容易把 AI 脑容量塞爆。这个本地免费插件用沙盒+本地搜索拦截冗余输出，最高省下 99% 上下文占用，对话更持久不降智。",
+    "highlights": [
+      "显著减少工具输出占用的上下文额度，省钱提速",
+      "内置本地 SQLite 全文检索，需要哪段再精准取回",
+      "零数据上报，兼容 Gemini CLI 等 10+ 种助手"
+    ],
+    "audience": "适合经常遇到“上下文已满”或日志太长导致 AI 变笨的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "iofficeai/aionui": {
+    "zhTitle": "全天候桌面端 AI 协作管家，把 20+ 命令行工具变图形界面",
+    "zhSummary": "一个开源的 7×24 小时可视化桌面工作台，可以把 Claude Code、Codex、OpenClaw 等 20 多种命令行 AI 统统装进图形界面里，还能自定义助手并让它们组队干活。",
+    "highlights": [
+      "不用对着黑框敲命令，图形界面统一管理多个 AI",
+      "支持给不同助手安排分工、组队协作",
+      "开源免费，适合长期常驻在电脑上使用"
+    ],
+    "audience": "适合讨厌黑框命令行、想要图形界面的新手用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "google/elephant-goldfish-model": {
+    "zhTitle": "Google 出品：帮 AI 在写代码前先做好“方案设计与评审”",
+    "zhSummary": "由 Google 开源的软件设计与代码评审技能插件，引导 Antigravity、Claude Code 等助手先理清技术方案和潜在缺陷再动手改代码，减少返工。",
+    "highlights": [
+      "Google 官方开源，近期每日涨星速度极快",
+      "强化 AI 的架构设计与代码自我评审环节",
+      "原生支持 Antigravity 与 Claude Code 插件体系"
+    ],
+    "audience": "适合希望 AI 先出靠谱方案、少写烂代码的研发人员",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "google/artemis": {
+    "zhTitle": "Google 开源：用大白话指挥 AI 自动测安卓 App（成功率 99%+）",
+    "zhSummary": "把你的自然语言指令直接转成可靠的安卓手机自动化操作，能自动点测流程、抓取崩溃日志，无缝配合 Antigravity 使用，在权威基准测试上成功率超过 99%。",
+    "highlights": [
+      "Google 官方项目，用大白话就能自动测安卓应用",
+      "自动捕获操作日志，方便 AI 定位问题",
+      "AndroidWorld 基准测试达到 99%+ 高成功率"
+    ],
+    "audience": "适合安卓开发者、测试人员或想做手机自动化的人",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "gamedev-skills/awesome-gamedev-agent-skills": {
+    "zhTitle": "79 套游戏开发专属技能（支持 Unity/Godot/Unreal/Roblox）",
+    "zhSummary": "想让 AI 帮你做游戏？这里整理了覆盖 Godot、Unity、虚幻、Roblox、Three.js 等十多个主流引擎的 79 套实测技能包和智能路由，不再让 AI 乱写过时 API。",
+    "highlights": [
+      "覆盖市面上几乎所有热门 2D/3D 与网页游戏引擎",
+      "所有技能均在真实游戏引擎上实测验证过",
+      "自带任务路由器，自动匹配当前引擎最合适的技能"
+    ],
+    "audience": "适合独立游戏开发者及想用 AI 试做小游戏的新手",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "kaankiziltug/logo-design-skill": {
+    "zhTitle": "带 1400+ 案例参考的 AI 矢量 Logo 设计技能包",
+    "zhSummary": "不仅教 AI 平面设计原则与 SVG 矢量绘图手艺，还附带超过 1400 个标志参考库和自检工具，让 Gemini CLI 等助手帮你产出真正能用的品牌 Logo。",
+    "highlights": [
+      "内置 1400+ Logo 参考库，审美有标准可依",
+      "直接输出清晰的 SVG 矢量图，放大不模糊",
+      "包含设计原则与成图检测，告别随手乱画"
+    ],
+    "audience": "适合做独立产品、自媒体起号、需要低成本设计 Logo 的人",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "oldcircle/geo-sleuth": {
+    "zhTitle": "给 AI 装上“地理侦探”技能：只看一张照片猜出拍摄地点",
+    "zhSummary": "结合 OpenStreetMap 地图几何特征、山体天际线、卫星图和街景，让 AI 仅凭一张照片推理出拍摄位置，并把完整推理依据一步步展示给你看。",
+    "highlights": [
+      "融合地图、海拔天际线与街景的多维度推理",
+      "每一步线索可追溯，不只是瞎猜一个城市",
+      "兼容 Gemini CLI、Cursor、Claude Code 等"
+    ],
+    "audience": "适合喜欢 OSINT 地理推理、技术探索或图寻游戏的玩家",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "louis-cfm/coucou": {
+    "zhTitle": "藏在 Mac 刘海和 iPhone 锁屏上的 AI 助手“监控小宠物”",
+    "zhSummary": "写代码时总要切回窗口看 AI 干完活没？它会在你 Mac 顶部刘海或 iPhone 锁屏上实时盯着 Antigravity、Gemini CLI 等工具进度，需要授权时直接点一下放行。",
+    "highlights": [
+      "不用反复切屏，Mac 刘海/iPhone 锁屏实时看进度",
+      "遇到风险操作可直接在锁屏或灵动岛点“批准”",
+      "支持记录会话并派发小助手后台处理仓库任务"
+    ],
+    "audience": "适合使用 Mac/iPhone、同时开好几个 AI 任务的开发者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "whitebr1ck/agy-powertools": {
+    "zhTitle": "Antigravity 2.0 颜值与效率增强插件：全中文汉化 + 用量面板",
+    "zhSummary": "专为 Antigravity 2.0 打造的原生界面增强插件，提供中文界面汉化、更紧凑的排版汇报、上下文缓存监控、会话分支和本地额度用量看板，国内用户装上顺手很多。",
+    "highlights": [
+      "一键汉化 Antigravity 原生界面，新手再也不怕英文菜单",
+      "实时显示上下文占用、缓存命中与额度消耗",
+      "支持从历史对话节点分叉，试错更方便"
+    ],
+    "audience": "强烈推荐给所有正在用 Antigravity 桌面端的中文用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "el4cteo/blender-skills": {
+    "zhTitle": "用 AI 指挥 Blender 做 3D 建模、贴图、绑骨和渲染动画",
+    "zhSummary": "把专业的 Blender 5.3 建模、UV 展开、PBR 材质、骨骼绑定、动画导出与质检流程封装成 AI 技能，让不会记复杂快捷键的新手也能用大白话驱动 3D 创作。",
+    "highlights": [
+      "覆盖 Blender 从建模到渲染导出的全套专业流程",
+      "兼容 Gemini CLI、Cursor、Claude Code 等主流助手",
+      "自带质量自检环节，减少模型穿模或贴图错误"
+    ],
+    "audience": "适合 3D 设计师、Blender 初学者与游戏美术创作者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "ink-q/agy-fast": {
+    "zhTitle": "Antigravity 免费加速器插件：对话轮数减 34%、省 31% 额度",
+    "zhSummary": "专门为 Google Antigravity 做的无侵入式 MCP 加速插件，在不改动官方界面和代码对比效果的前提下，显著减少来回对话次数、节省 Token 额度并降低上传流量。",
+    "highlights": [
+      "实测对话轮次减少约 34%，Token 消耗省约 31%",
+      "无侵入设计，不破坏 Antigravity 原生体验",
+      "支持 CLI、桌面端和 IDE 全形态"
+    ],
+    "audience": "适合觉得 Antigravity 跑任务太费额度或偏慢的用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "minglink/dsh-infinite-gen-5": {
+    "zhTitle": "全自动 AI 逆向分析工作台（集成 Ghidra 与自动脱壳）",
+    "zhSummary": "面向二进制安全与逆向工程的专业 MCP 工作台，内置 Ghidra、x64dbg、Unicorn 和自动脱壳器，让 Antigravity 等 AI 助手自动完成反编译与漏洞分析。",
+    "highlights": [
+      "一站式集成 Ghidra、调试器与自动脱壳引擎",
+      "以 MCP 工具形式供 Antigravity / Claude 调用",
+      "把繁琐的人工逆向流程大幅自动化"
+    ],
+    "audience": "仅适合逆向工程、安全研究员等专业技术人群",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "nanako0129/sepia": {
+    "zhTitle": "给 AI 文章“去 AI 味”的写作润色技能（基于学术论文）",
+    "zhSummary": "很多人嫌 AI 写出来的小说或文章一股“机翻八股文”味。这个技能基于 StoryScope 论文研究，专门帮 AI 修正叙事结构、去掉套话，写出像真人一样自然的文章。",
+    "highlights": [
+      "专门解决“AI 味太重、假大空套话多”的痛点",
+      "区分小说叙事修复与专业写作不同场景规则",
+      "为 Antigravity 等主流工具提供原生插件支持"
+    ],
+    "audience": "适合小说作者、自媒体写手及经常用 AI 润色文案的人",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "nanaism/yomiyasu": {
+    "zhTitle": "把生硬的“AI 日语”润色成地道自然日语的技能包",
+    "zhSummary": "专门针对日语生成场景的 Agent 技能包，把 AI 直译出来略显怪异的日语，改写成符合母语者表达习惯的自然日语。",
+    "highlights": [
+      "聚焦日语文本润色与地道化表达",
+      "作为标准 Agent Skill 可直接装入各类工具",
+      "适合日区出海产品文案或日语内容校对"
+    ],
+    "audience": "适合日语学习者、日区运营或做日本市场的产品团队",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "morganlinton/beautifulrust": {
+    "zhTitle": "教 AI 写出地道、不报错的高质量 Rust 代码技能包",
+    "zhSummary": "Rust 语言入门难、编译报错多，AI 也常写不顺。这套技能专门教 AI 掌握惯用 Rust 写法和代码审查规范，并附带实测过的 clippy 检查配置。",
+    "highlights": [
+      "专攻 Rust 痛点：写代码、Code Review 与跨语言移植",
+      "附带经过实战检验的 clippy 规则配置",
+      "支持 Gemini CLI、Cursor、Claude Code 等"
+    ],
+    "audience": "适合正在学 Rust 或用 AI 写 Rust 项目的开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "danielwh2/sprite-stacking": {
+    "zhTitle": "把 4 张平面像素画变成可旋转的“伪 3D”游戏精灵",
+    "zhSummary": "做像素风游戏的小巧神器！只要准备四个视角的像素图，这个技能就能指挥 AI 自动堆叠生成可以 360 度旋转的立体“伪 3D”像素角色素材。",
+    "highlights": [
+      "输入四视图像素画即可产出可旋转伪 3D 精灵",
+      "省去大量手绘各角度帧动画的枯燥工作",
+      "兼容 Gemini CLI、Cursor、Claude Code 等"
+    ],
+    "audience": "适合独立游戏制作人与像素画爱好者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "nkjdslcvanv/antigravity-codex-theme": {
+    "zhTitle": "Antigravity 桌面端皮肤 + 汉化 + 额度监控一体插件",
+    "zhSummary": "不修改官方安装包即可热更新安装！给 Google Antigravity 桌面端加上 Codex 风格昼夜主题、右键菜单中文汉化、5小时/7天额度统计及侧栏状态视图。",
+    "highlights": [
+      "不改核心安装包，按需启用且支持一键热更新",
+      "自带中文界面与右键汉化，附带额度/用量监控",
+      "支持本地与 SSH 远程开发实时会话统计"
+    ],
+    "audience": "适合喜欢高颜值主题且需要看额度的 Antigravity 用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "w01fb0ss/pibot": {
+    "zhTitle": "驻扎在电脑上的本地 AI 团队，手机也能确认高风险操作",
+    "zhSummary": "开源无遥测的本地 AI Agent 团队工具，在 Windows/Mac/Linux 上直接帮你的电脑干活（操控电脑、浏览器、MCP），遇到危险操作前会停下来等你用手机或桌面确认。",
+    "highlights": [
+      "支持多助手群聊协作、操控浏览器和电脑桌面",
+      "高风险动作强制二次确认，安全可控",
+      "支持从手机端远程审批和查看进度"
+    ],
+    "audience": "适合想把电脑交给 AI 自动办公、同时注重隐私安全的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "fanch-hui/agy-lab": {
+    "zhTitle": "让 Antigravity 接入 ChatGPT 会员或第三方大模型（带汉化）",
+    "zhSummary": "想在 Google Antigravity 里用自己的 ChatGPT 订阅或国内第三方 OpenAI 格式模型？这个本地实验沙盒帮你无缝接入、支持多账号切换，还自带中文界面优化。",
+    "highlights": [
+      "打破限制，把 GPT 订阅和第三方模型接入 Antigravity",
+      "支持多账号快速切换与 Mac/Win/Linux 全平台",
+      "隔离运行更安全，并可选配中文 UI 集成"
+    ],
+    "audience": "适合想在 Antigravity 里混用其他大模型账号的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "mocasus/unprompted": {
+    "zhTitle": "专治“AI 生成网页千篇一律塑料感”的网页美学引擎",
+    "zhSummary": "提供 7 种符合无障碍标准的艺术级网页设计原型、67 项自动质检与修复，以及 Tailwind v4 / shadcn 导出能力，让 AI 写出来的网站更有设计感而非廉价模板。",
+    "highlights": [
+      "反“AI 廉价模板感（Anti-slop）”的专项设计引擎",
+      "内置 67 项网页细节自动检查与一键修复",
+      "支持标准 MCP 服务器接入 Antigravity 等工具"
+    ],
+    "audience": "适合做官网、落地页、SaaS 前端的独立开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "erkamyaman/sleepytoken": {
+    "zhTitle": "趁你睡觉时把没用完的 AI 额度自动变成真实项目",
+    "zhSummary": "每天包月买来的 AI Token 没用完过期太可惜？用 Rust 写的这个小工具会在你睡觉时，自动读取你记事本里的灵感点子，趁着闲置额度帮你把原型代码敲出来。",
+    "highlights": [
+      "全自动“榨干”每天睡前剩余的 AI 订阅额度",
+      "自动读取你的备忘录/笔记点子生成可运行项目",
+      "Rust 编写轻量高效，近期日涨星高达 580+"
+    ],
+    "audience": "适合脑洞很多、又常浪费每日 AI 额度的开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "andrew-babo/muse4ai": {
+    "zhTitle": "Muse 开源桌面客户端：把 Muse 变成有长期记忆的 AI 员工",
+    "zhSummary": "非官方但口碑极佳的 Muse 开源桌面端。它能给你的 Muse 账号赋予独立身份、长期记忆和技能包，还能让 Claude、ChatGPT、Cursor 直接给这些 Muse 员工派活。",
+    "highlights": [
+      "图形桌面软件，支持 Windows，开箱体验友好",
+      "给 Muse 加上持久身份与长期记忆，越用越懂你",
+      "支持用 MCP / REST / CLI 让其他 AI 调度它"
+    ],
+    "audience": "强烈推荐给所有想在电脑上更好用 Muse 的新手用户",
+    "difficulty": "easy",
+    "isStarterPick": true
+  },
+  "czg86389-hub/muse2api": {
+    "zhTitle": "把 Muse.ai 转成通用 OpenAI 接口，支持画图做视频和多账号轮询",
+    "zhSummary": "将 Muse（muse.ai）逆向封装成标准 OpenAI 兼容 API，不仅可以对话，还支持文生图、文生视频/图生视频、多账号池自动轮转与 48 小时自动续期。",
+    "highlights": [
+      "把 Muse 的对话、画图、视频能力变成通用 API",
+      "内置多账号池轮询与自动保活，不怕单号限流",
+      "中文开发者维护，方便接入各种开源聊天前端"
+    ],
+    "audience": "适合想把 Muse 接入第三方聊天客户端或自研软件的玩家",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "jasonbitsmith/muse-skills": {
+    "zhTitle": "300 条中文 Muse 实用技能包：痛点 + 三步做法，点开即用",
+    "zhSummary": "专为中文用户整理的 300 条 Muse 现成技能说明书，每一条都用“一句话痛点 + 三步怎么做”写得明明白白，零基础复制粘贴就能让 Muse 帮你解决具体问题。",
+    "highlights": [
+      "300 条全中文实操技能，零门槛直接看懂",
+      "每条都按“痛点 + 三步做法”排版，无需摸索",
+      "覆盖办公、学习、创作等海量日常高频需求"
+    ],
+    "audience": "最适合刚上手 Muse、不知道该拿它做什么的纯新手",
+    "difficulty": "easy",
+    "isStarterPick": true
+  },
+  "win4r/museai-skills": {
+    "zhTitle": "Muse AI 68 套核心技能与运行环境存档（非官方百科快照）",
+    "zhSummary": "完整归档了 muse.ai 的 68 套内置技能、工作流指南和连接器清单，如果你想研究 Muse 底层是怎么执行任务或参考官方写法，这是最全的一份镜像档案。",
+    "highlights": [
+      "完整收录 68 套 Muse AI 技能与工作流参考",
+      "包含连接器（Connector）配置文件范例",
+      "适合想自己给 Muse 写新技能的进阶用户参考"
+    ],
+    "audience": "适合想深入了解 Muse 技能编写方式的学习者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "afk-surf/comma": {
+    "zhTitle": "开源免费的“主动型超级助手”，24小时在线可自部署平替 Muse",
+    "zhSummary": "不依赖单次对话窗口、能主动干活的开源超级个人助手，会用浏览器、会操控电脑、会管文件还支持远程控制，既兼容 Claude/Codex，也能当成 Muse/Dots 的自部署平替。",
+    "highlights": [
+      "主动型、无会话限制的 24 小时个人 AI 管家",
+      "具备电脑操控（Computer Use）与浏览器自动化能力",
+      "可作为 Meta Muse / OpenAI Dots 的完全开源平替"
+    ],
+    "audience": "适合有服务器折腾能力、想要完全自主可控个人助手的玩家",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "masonmosen/muse-video-prompt-skill": {
+    "zhTitle": "用 Muse 一键做长视频的“六段式提示词”实战技能",
+    "zhSummary": "针对 Muse 内置视频生成功能（Muse Video）打磨的实战工作流：从写出专业六段式分镜提示词，到分段生成、多段拼接长片、再到自动抽帧核查画面连贯性一条龙搞定。",
+    "highlights": [
+      "附带中英文“写词→生片→拼接→抽帧质检”全流程",
+      "大幅提升 Muse 视频生成的人物与画面一致性",
+      "拿来就能套用模板拍出更长更稳的 AI 短片"
+    ],
+    "audience": "适合想用 Muse 制作 AI 短视频、短剧的自媒体创作者",
+    "difficulty": "easy",
+    "isStarterPick": true
+  },
+  "pluviobyte/saas-growth-agents": {
+    "zhTitle": "把做海外 SaaS 的增长杂活外包给 Muse / AI 助手",
+    "zhSummary": "一套专门干“产品推广与市场调研”的技能包：新词雷达发现需求、找竞品外链、批量提交导航站，甚至还带了抖音评论区分析包，帮你省下大量手工运营时间。",
+    "highlights": [
+      "覆盖新词挖掘、竞品调研、导航站提交全套增长活",
+      "附带社交分析与抖音评论洞察技能包",
+      "兼容 Muse、Grok Bot、Claude Code 等多平台"
+    ],
+    "audience": "适合独立开发者、出海创业者和产品增长运营",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "nyanshiba/muse-tan": {
+    "zhTitle": "“Muse酱”的精选个人技能库（含无浏览器抓取 X 推文连接器）",
+    "zhSummary": "作者把自己的专属 Muse 助手（Museたん）日常用的技能和目录结构开源分享出来，其中还自带一个无需开浏览器就能直接抓取 X（Twitter）长推文的连接器。",
+    "highlights": [
+      "真实个人日常助手的技能配置参考，接地气",
+      "自带免浏览器的 X 平台串文（Thread）抓取器",
+      "方便参考如何长期喂养和组织自己的 Muse 目录"
+    ],
+    "audience": "适合想看别人怎么把 Muse 养顺手、爱逛 X 抓资料的人",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "shuo4476-ship-it/muse-active-learning": {
+    "zhTitle": "给 Muse 装上“主动学习外挂”：不会的事自己去 GitHub 学",
+    "zhSummary": "非常有意思的中文技能！当 Muse 遇到自己不会做的新任务时，它会自动去 GitHub 搜索学习现成方案，等你确认安全好用后，再沉淀为它自己的永久记忆和技能。",
+    "highlights": [
+      "让 Muse 从“被动等指令”变成“遇到不会主动查资料”",
+      "学完必须经过用户确认才使用，安全可控",
+      "近期日均涨星极快（75+/天），潜力很大"
+    ],
+    "audience": "适合希望自己的 Muse 越来越聪明、能自我进化的用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "michael-denyer/pstack-claude": {
+    "zhTitle": "把 Cursor 好用的工程工作流搬运到 Muse / Antigravity 等 14 个平台",
+    "zhSummary": "把经典的 pstack 严谨开发工作流翻译适配到 Muse、Antigravity、Claude Code、Codex、DeepSeek 等十多个工具，让你换哪个 AI 都能享受同款丝滑流程。",
+    "highlights": [
+      "横跨 14+ 种主流 AI 编程助手的统一工作流",
+      "把 Cursor 里的优秀工程习惯带到 Muse Code",
+      "减少 AI 跳过测试或半途而废的情况"
+    ],
+    "audience": "适合习惯用严谨流程写代码、跨多款 AI 切换的开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "leepokai/codync": {
+    "zhTitle": "用 iPhone 或电脑远程发消息，像聊微信一样指挥本地 40+ AI 干活",
+    "zhSummary": "Rust 编写的免费开源跨端遥控器，也是 Muse 和 Dots 的高颜值平替。你可以随时用 iPhone、Mac 或 Windows 给自己电脑上跑着的 Claude、Gemini CLI、Codex 等 40 多种 AI 发消息派活。",
+    "highlights": [
+      "支持用 iPhone 手机远程遥控家里电脑上的 AI 助手",
+      "自带订阅即可接入 40+ 种开源或商业 AI 代理",
+      "开源免费，Rust 打造稳定高效"
+    ],
+    "audience": "适合经常不在电脑前、想随时用手机指挥 AI 干活的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "agentlas-ai/agentlas-os": {
+    "zhTitle": "受 Meta Muse 启发的开源 AI 操作系统（带自检闭环与长期记忆）",
+    "zhSummary": "借鉴 OpenAI Dots 和 Meta Muse 理念打造的开源 Agent 操作系统，内置分层记忆、执行收据与核验循环（做完必须拿证据复查），支持自带 Claude/Codex/Cursor 模型接入。",
+    "highlights": [
+      "带有严格的“收据与校验”闭环，防止 AI 谎报完工",
+      "提供作用域隔离的长期记忆管理",
+      "支持自带主流模型（BYOM）搭建个人 Agent OS"
+    ],
+    "audience": "适合对 Agent 底层架构感兴趣、想自建系统的进阶玩家",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "gmickel/flow-next": {
+    "zhTitle": "从想法/Bug 一键走到可合并代码的严谨工作流插件",
+    "zhSummary": "给 Muse Code、Claude Code、Cursor 等工具装上的全流程质量插件：先把需求写成清晰规格，再跨模型交叉审风险，最后做真实 QA 验收并把凭证留在仓库里。",
+    "highlights": [
+      "比单靠 AI 裸写更快更稳，全程有风险交叉复核",
+      "支持从 Bug/想法直接交付到可验证的 Pull Request",
+      "兼容 Muse Code、Claude Code、Codex 等多平台"
+    ],
+    "audience": "适合对代码质量要求高、不想帮 AI 擦屁股的开发者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "wenyuchiou/academic-writing-skills": {
+    "zhTitle": "中英文论文写作与审稿助手：支持一键体检和 Word 修订模式写回",
+    "zhSummary": "支持简体/繁体中文和英文的学术写作技能包，能用严密证据链检查论文（.docx / .tex），还能安全地用 Word 的“修订模式（Track Changes）”把修改意见写回原稿，不瞎改原文。",
+    "highlights": [
+      "原生支持 Word 修订模式写回，每一处改动都清晰可见",
+      "支持中英文论文及 LaTeX（.tex）全流程体检与润色",
+      "兼容 Meta Muse、Antigravity、Claude Code 等多平台"
+    ],
+    "audience": "非常适合写毕业论文、投稿期刊的高校师生和科研作者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "www222fff/muse2api": {
+    "zhTitle": "支持可插拔驱动的异步版 Muse.ai 转 OpenAI 接口网关",
+    "zhSummary": "另一款高人气的 Python 异步网关，能把 muse.ai 转成 OpenAI 标准接口，特色是驱动方式灵活（支持浏览器 CDP 接管、HTTP 直连或模拟测试模式）。",
+    "highlights": [
+      "异步高并发架构，适合后端服务集成",
+      "支持浏览器 CDP 与 HTTP 等多种可插拔底层驱动",
+      "接入后可让任意兼容 OpenAI 的客户端调用 Muse"
+    ],
+    "audience": "适合有一定 Python/后端部署经验的技术玩家",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "aqua5230/usage": {
+    "zhTitle": "在 Mac 菜单栏或 Windows 托盘实时盯着 Muse Code 等剩余额度",
+    "zhSummary": "免费开源无追踪的小巧桌面工具！帮你把 Muse Code、Antigravity、Claude Code、Codex 等的 5 小时及每周额度限制、重置倒计时直接钉在电脑状态栏上。",
+    "highlights": [
+      "不用开网页，电脑右上角/右下角随时瞄一眼剩余额度",
+      "同时监控 5 小时窗口与每周额度及重置倒计时",
+      "原生支持 Mac 与 Windows，免费无广告无遥测"
+    ],
+    "audience": "适合天天高强度用 AI、老担心突然触及额度上限的人",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "phuryn/grok-build-vscode": {
+    "zhTitle": "在 VS Code 里一网打尽 Muse Code、Antigravity 等多个助手",
+    "zhSummary": "一个图形化的 VS Code 集成扩展，把 Muse Code、Antigravity、Grok Build、Claude、Codex 聚在同一个界面里操作，还带挂机自动推进（AFK Pilot）功能。",
+    "highlights": [
+      "在熟悉的 VS Code 编辑器里统一调用多个主流 AI",
+      "提供可视化操作面板，减少手动输命令行",
+      "支持挂机自动推进模式，适合长任务"
+    ],
+    "audience": "适合习惯用 VS Code 写代码、同时用多款 AI 插件的开发者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "huangguojia/goodjob": {
+    "zhTitle": "外贸获客 CRM 系统与 Muse 外贸获客/产品上架技能包",
+    "zhSummary": "外贸从业者开源的客户管理系统（CRM），附带配合 Muse 使用的外贸找客户、线索同步 CRM 与产品上架配套提示词技能（注：部分网盘资料需按作者说明获取）。",
+    "highlights": [
+      "结合真实外贸业务场景的 CRM 与 Muse 提示词方案",
+      "涵盖获客线索整理与平台产品上架辅助",
+      "直接贴合外贸销售日常流程"
+    ],
+    "audience": "适合做外贸业务、需要用 AI 辅助整理客户线索的从业者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "tninja/ai-code-interface.el": {
+    "zhTitle": "Emacs 用户的统一 AI 编程接口（支持 Muse Code 与 Antigravity）",
+    "zhSummary": "专为老牌编辑器 Emacs 打造的统一 AI 接入层，在一个插件里平滑切换 Muse Code、Antigravity CLI、Claude Code、OpenAI Codex 等多种智能编程助手。",
+    "highlights": [
+      "Emacs 生态少有的全兼容多 Agent 统一接口",
+      "同时支持 Muse Code、Antigravity CLI 等主流工具",
+      "无缝融入 Emacs 快捷键与工作流"
+    ],
+    "audience": "仅适合长期使用 Emacs 编辑器的极客开发者",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "cryptoyuyyy02/stickman-video-director": {
+    "zhTitle": "Muse 火柴人故事视频全自动导演技能（分镜+配音+BGM+剪辑）",
+    "zhSummary": "非常受欢迎的视频创作技能！装给 Muse 后，它可以像导演一样包办火柴人动画故事短视频的分镜画面生成、旁白配音、背景音乐搭配到最终剪辑成片。",
+    "highlights": [
+      "全流程自动化生成爆款火柴人解说/故事短视频",
+      "覆盖画面、配音、配乐和剪辑四个核心环节",
+      "对不懂复杂剪辑软件的新手极其友好"
+    ],
+    "audience": "适合做知识科普、情感故事号的自媒体短视频创作者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "beyondworks/aigit": {
+    "zhTitle": "把你的所有 AI 助手拉进同一个本地聊天室群聊协作",
+    "zhSummary": "就像给 Claude Code、Codex、Muse、ChatGPT Dots 等建了一个本地“微信群”。你可以把多个 AI 拉到一个房间里互相讨论、接力干活，看着它们一起解决难题。",
+    "highlights": [
+      "本地群聊模式，让不同品牌的 AI 坐在一起沟通",
+      "支持 Muse、Claude Code、Codex、Dots 等多代理",
+      "轻量直观，近期增速很快"
+    ],
+    "audience": "适合喜欢让多个不同大模型头脑风暴、互相挑刺的用户",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "firstmuse-ai/local-turnstile-route": {
+    "zhTitle": "帮 Muse 代理本地处理 Cloudflare 站点校验的实战技能手册",
+    "zhSummary": "专门针对 Muse Agent 的流程化技能手册（Playbook），用于在本地开发与合规调试场景中顺畅路由并处理带有 Cloudflare Turnstile 校验页面的访问路径。",
+    "highlights": [
+      "面向 Muse Agent 的专用路由攻略技能包",
+      "聚焦本地自测与自动化流程稳定性",
+      "开箱可按 Skill 文档接入 Muse"
+    ],
+    "audience": "适合在自动化流程中遇到网站校验瓶颈的技术玩家",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "frio99/muse-ugc-skills": {
+    "zhTitle": "用 Muse 从零做出“真人感 AI 口播带货短视频（UGC）”",
+    "zhSummary": "专为电商带货和自媒体打造的 Muse 技能包：从写接地气的口播台词脚本开始，一路陪你生成极具真人质感的 AI UGC 视频成片，省去高昂真人实拍成本。",
+    "highlights": [
+      "聚焦“真人感”口播短视频，不像僵硬的机械数字人",
+      "覆盖“写脚本→生成画面→成片剪辑”全流程",
+      "中英文双语说明，电商和内容团队直接可用"
+    ],
+    "audience": "适合跨境电商、品牌推广和带货短视频运营人员",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "znc15/museconnect": {
+    "zhTitle": "Docker 一键部署：把 Meta Muse 接入你的 QQ、Telegram 和网页端",
+    "zhSummary": "非常实用的开源桥接网关！只需通过 Docker 部署一下，就能直接在熟悉的 QQ、Telegram 聊天窗口或者自带的网页控制台里跟 Meta muse.ai 随时对话派活。",
+    "highlights": [
+      "支持国内高频使用的 QQ（OneBot v11）和 Telegram",
+      "自带网页管理控制台，Docker 一键起服务",
+      "让你不用守着网页端，在聊天软件里就能用 Muse"
+    ],
+    "audience": "适合想把 Muse 拉进 QQ 群/个人聊天随时调用的进阶玩家",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "tadshino/free-model-rotation-skill-for-ai-agents": {
+    "zhTitle": "“白嫖免费大模型”防踩坑轮换技能包（附每月实测避雷榜）",
+    "zhTitleAlt": "免费大模型防踩坑轮换技能",
+    "zhSummary": "教 Muse / Claude Code 等助手聪明地用免费模型：每月跟踪各大免费接口变政与下线通知，按实测排好固定顺位切换，并附上实战避坑清单，省钱又不被“假免费”坑。",
+    "highlights": [
+      "按月更新免费大模型额度变动与停服预警",
+      "基于实测稳定度排优先级，比瞎切路由更稳",
+      "专门避开“官方宣称免费但实际不可用”的常见坑"
+    ],
+    "audience": "适合预算有限、想长期稳定白嫖免费模型额度的用户",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "dongyunzou/muse-spark-h200-serving": {
+    "zhTitle": "在 8 张 H200 显卡上基于 SGLang 部署 Muse Spark 的高性能方案",
+    "zhSummary": "硬核底层推理工程项目：记录并开源了在 8×H200 GPU 集群上使用 SGLang 高效部署 Meta Muse Spark 大模型的完整方案，突破 400KB 限制并附带实测性能数据。",
+    "highlights": [
+      "面向超大规模 GPU 集群的高吞吐推理优化",
+      "突破上下文/请求大小限制，附带完整性能测量",
+      "底层 SGLang 工程实战参考价值高"
+    ],
+    "audience": "仅适合做大模型底层推理部署与算力优化的 AI 基础设施工程师",
+    "difficulty": "hard",
+    "isStarterPick": false
+  },
+  "iamaanahmad/everything-muse": {
+    "zhTitle": "Meta Muse 全套入门百科指南（CLI + API + 插件 + 技能全解析）",
+    "zhSummary": "写得非常全的 Muse 新手大全！从怎么开始用 Muse、Muse Code 命令行怎么玩，到 Meta 模型接口、Chrome 浏览器扩展、MCP 连接器和实战技能范例一篇讲透。",
+    "highlights": [
+      "新手一站式吃透 Muse、Muse Code 和 Meta 模型接口",
+      "涵盖 Chrome 插件、MCP、Poppy 协议等最新生态组件",
+      "附带可直接照抄的提示词和技能例子"
+    ],
+    "audience": "非常适合想系统了解 Meta Muse 到底有哪些玩法的小白",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "bungrahman/muse-video-skills": {
+    "zhTitle": "6 种爆款竖屏短视频风格一键生成（含火柴人/3D/动效/彩铅画）",
+    "zhSummary": "专为 Muse 打造的端到端竖屏短视频制作技能库，涵盖 Roblox 风 3D、火柴人线条、Remotion 动效图形、实景叠加、真人替换和彩铅动画等多种高流量视频风格。",
+    "highlights": [
+      "一次拥有 6+ 种抖音/TikTok/Shorts 热门竖屏画风",
+      "端到端自动出片，不用自己啃剪辑与动效软件",
+      "刚开源日增星即破 20+，视频玩家关注度极高"
+    ],
+    "audience": "适合做 TikTok、小红书、抖音竖屏短视频的创作者",
+    "difficulty": "easy",
+    "isStarterPick": false
+  },
+  "x-half/voice-clone-tts": {
+    "zhTitle": "用一段短短录音帮 Muse 克隆人声配音（自带二次元预设声线）",
+    "zhSummary": "基于 VoxCPM2 的 Muse 声音克隆技能：只要提供一小段参考音频就能复制出相似声音，甚至贴心地内置了甘雨、雷电将军等热门角色预设语音包，做视频配音超有趣。",
+    "highlights": [
+      "只需极短参考音频即可完成高质量声音克隆",
+      "内置多款热门二次元角色预设声线开箱可试",
+      "可配合 Muse 视频生成技能实现全自动配音"
+    ],
+    "audience": "适合做游戏二创、动漫解说或需要个性化配音的创作者",
+    "difficulty": "medium",
+    "isStarterPick": false
+  },
+  "zhenzk/muse-desktop": {
+    "zhTitle": "Windows 专享开源 Muse 桌面套壳客户端（支持多账号登录）",
+    "zhSummary": "不喜欢每次都在浏览器标签页里找 Muse？这是一个基于 Electron 打造的开源 Windows 桌面客户端，给你独立软件般的体验，还贴心支持多个 Muse 账号切换。",
+    "highlights": [
+      "专为 Windows 用户打造的独立桌面客户端",
+      "内置多账号支持，切换工作号与个人号更省心",
+      "纯开源客户端外壳，比网页端用起来更顺手"
+    ],
+    "audience": "适合使用 Windows 电脑、想要独立 Muse 桌面软件的新手",
+    "difficulty": "easy",
+    "isStarterPick": false
+  }
+}
