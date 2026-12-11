@@ -1,5 +1,15 @@
 # AI Agent 开源宝藏榜（Antigravity/Gemini & Muse）
 
+## 🌐 [👉 点此在线查阅宝藏榜：https://pphxinlin.github.io/ai-agent-github-radar/](https://pphxinlin.github.io/ai-agent-github-radar/)
+
+| 想看什么 | 直达链接 |
+| --- | --- |
+| 🌐 在线榜单网站（每 3 天自动更新） | [pphxinlin.github.io/ai-agent-github-radar](https://pphxinlin.github.io/ai-agent-github-radar/) |
+| 📊 最新一期原始数据 | [data/latest.json](data/latest.json) |
+| 📖 项目中文白话解说库 | [data/zh-summaries.json](data/zh-summaries.json) |
+| ⚙️ 搜索词与功能栏目配置 | [config/queries.json](config/queries.json) |
+| ⏰ 每 3 天自动更新工作流 | [weekly-radar.yml](.github/workflows/weekly-radar.yml) · [运行记录](https://github.com/pphxinlin/ai-agent-github-radar/actions) |
+
 每 **3 天**早上 **08:30 (UTC+8)** 自动在 GitHub 上精选 **Antigravity / Gemini** 与 **Muse** 两大 AI Agent 生态的：
 1. **🏆 最热门 Top 20（点星最多）**
 2. **🚀 飙升最快 Top 20（涨星速度最快）**
